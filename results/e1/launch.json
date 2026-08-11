@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "started",
+  "started_at": "2026-08-11T00:36:20+08:00",
+  "pid": 53903,
+  "device": "mps",
+  "command": [
+    "/Users/phantaci/Documents/Rethinkfun深度学习/schedule_free_research/.venv/bin/python",
+    "-u",
+    "/Users/phantaci/Documents/Rethinkfun深度学习/schedule_free_research/scripts/run_e1_search.py",
+    "--execute",
+    "--device",
+    "mps",
+    "--manifest",
+    "/Users/phantaci/Documents/Rethinkfun深度学习/schedule_free_research/results/preregistration/manifest.locked.json",
+    "--matrix-config",
+    "/Users/phantaci/Documents/Rethinkfun深度学习/schedule_free_research/configs/e1_preregistered.json"
+  ],
+  "manifest": "results/preregistration/manifest.locked.json",
+  "manifest_file_sha256": "b444405a24683d69f9dac2102414fe8168ee33ba0463aaec2c4720da6e3352f7",
+  "manifest_sha256": "0e1276cceaa46486b0944e7046df5f94277cd00c0c3f9dddb1bd4042d18860bb",
+  "log": "results/e1/e1.log",
+  "test_set_accessed": false
+}

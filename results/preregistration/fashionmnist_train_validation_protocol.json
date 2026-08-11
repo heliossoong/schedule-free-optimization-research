@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "FashionMNIST",
+  "official_constructor": "FashionMNIST(train=True)",
+  "source_size": 60000,
+  "train_size": 55000,
+  "validation_size": 5000,
+  "split_seed": 0,
+  "split_method": "torch.randperm",
+  "train_indices_sha256": "47eba3e94df96937ae8c2b0670cdb80661bb866b6f9bab8de852ee68dc5a33a1",
+  "validation_indices_sha256": "a80ccd6c95a3aa08fcfb7a5a10ffc883344da48ec37ce605220f964cef14cb26",
+  "normalization_mean": [
+    0.286323621566436
+  ],
+  "normalization_std": [
+    0.3531512197356749
+  ],
+  "normalization_source": "train-55000-only",
+  "test_dataset_constructed": false,
+  "test_set_accessed": false
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at": "2026-08-11T12:03:05+08:00",
+  "authorization_manifest_sha256": "ac5a9fcd04b0532c1e808ff31d2903858a409fa7dbd6d886d6ed115d727e46c0",
+  "final_test_plan_sha256": "394d80dabfa206f3df8acc3dcc722ce79bcf5d265f8efd833aa81804fad4ae6d",
+  "prepared_model_count": 21,
+  "test_dataset_constructed": true,
+  "test_set_accessed": true,
+  "test_results_used_for_selection": false,
+  "completed_at": "2026-08-11T12:03:16+08:00",
+  "completed_evaluations": 21,
+  "result": "results/final_test/results.json",
+  "result_sha256": "e513045d6d6fc71864fb622af295121ac7f14aade2a8a863f8fe95319d64e674"
+}

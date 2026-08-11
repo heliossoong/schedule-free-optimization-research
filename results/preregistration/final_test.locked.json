@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "locked_for_test",
+  "prepared_at": "2026-08-11T11:47:59+08:00",
+  "final_test_authorized": true,
+  "one_time_consumption": true,
+  "test_set_accessed": false,
+  "test_results_used_for_selection": false,
+  "selection_and_analysis_frozen": true,
+  "final_test_plan": "results/preregistration/final_test_plan.json",
+  "final_test_plan_sha256": "394d80dabfa206f3df8acc3dcc722ce79bcf5d265f8efd833aa81804fad4ae6d",
+  "evaluation_count": 21,
+  "registered_artifacts": {
+    "e1_selection": {
+      "path": "results/e1/selection.locked.json",
+      "sha256": "fb1fd290d86419b5da2855dcdf4854769228589ec6f2b5a32856bf37413cf469",
+      "manifest_sha256": "ed3fee84da370563889e1d19de3f67e21621a9710d219be73e4ea8f94d475dc8"
+    },
+    "e2_execution": {
+      "path": "results/preregistration/e2.locked.json",
+      "sha256": "bbffc2779045f564c8fdb88905e5fe6832a80ced4b774c6a6249a1935c78fb18",
+      "manifest_sha256": "0fc0a0aa92655f79a9129863f8d37193a8190eb328181ef5d310aad909dcfb9a"
+    },
+    "e2_analysis": {
+      "path": "results/preregistration/e2_analysis.locked.json",
+      "sha256": "d3f60ce3305d79477519ee9590884fde6539c89a1dffcef6e54de632e32835cd",
+      "manifest_sha256": "ac4e3f47cfe496cbf7e09f75b5c1100e243b261cf7185c8da07570d3f23d908f"
+    },
+    "final_test_plan": {
+      "path": "results/preregistration/final_test_plan.json",
+      "sha256": "394d80dabfa206f3df8acc3dcc722ce79bcf5d265f8efd833aa81804fad4ae6d"
+    },
+    "data_protocol": {
+      "path": "results/preregistration/fashionmnist_train_validation_protocol.json",
+      "sha256": "b45cfca147b23844e5d340737f67e7d5d47215a59113bd66be6d8d24854ebaa9"
+    },
+    "final_test_protocol": {
+      "path": "FINAL_TEST_PROTOCOL.md",
+      "sha256": "337f9f2516952a3999d58e8837e2e7e9da4140839772c0c17e14dd0462e83b2f"
+    }
+  },
+  "implementation_files_sha256": {
+    "src/sf_research/access.py": "0fb454fdf85aa8691741bafcff07c16824487513f40f52b3bc00deaf59840a1e",
+    "src/sf_research/batchnorm.py": "4099be85fd686ab34046d4ce9151ea748fab04640d8258e80999fd6c2c02c3fb",
+    "src/sf_research/config.py": "d0d2100dd0806643623878df88cca1b35410cbba8258f0311fd8c112338b8954",
+    "src/sf_research/data.py": "5c38344c89632d2c273c235d51af20e289c8f93a9d4ab2c17abb426c79b17573",
+    "src/sf_research/device.py": "36cf583ca505f784f41be6d6cccba60cfb69f89fca0f77f276190369bc38376d",
+    "src/sf_research/final_test.py": "b045af64301c12ca21c4e3b89e99b14a8d5511655c30696ea86d5646c7a742fe",
+    "src/sf_research/metrics.py": "8ead8035bfec8ae08a41cab69abc4c093c49fcceb23739026d7bfde47df78c3f",
+    "src/sf_research/models.py": "427f5b58b58efd8228dc950a8af55ae0f36785f0e732f7409cdbf8e83c5b8198",
+    "src/sf_research/reproducibility.py": "760c2071fa428a4216d1886ed9496d8572e9044d03a6cc34f778561be97bce31",
+    "src/sf_research/training.py": "d300c2938707ff38cbadcc7f673174d9883541907098beb3869dd85b521cbd73",
+    "scripts/lock_final_test.py": "94381937ecd8571e605e7ee7db246612aae29ea3b28a4205bde636d41b4adcf1",
+    "scripts/prepare_final_test.py": "1d76a0e62a732038166b03b1e9177d49cc868dea3ee6b32fb3adb598ac066593",
+    "scripts/run_final_test.py": "9ff6afa389c38f0c5aedf21f5f24c5290f3f77d6a86b657c5516a9539783048a",
+    "tests/test_final_test.py": "d3f2a8b7fc3b4800d02e5ba1737f454e3cd5b2a1a8e8a26f195a3637e37e99ae"
+  },
+  "authorization_required": "锁定并一次性评估 test",
+  "consumption_record": "results/final_test/consumption.json",
+  "manifest_sha256": "ac5a9fcd04b0532c1e808ff31d2903858a409fa7dbd6d886d6ed115d727e46c0",
+  "source_ready_manifest": "results/preregistration/final_test.ready.json",
+  "source_ready_manifest_file_sha256": "81522fe9b4729cdad43e17e6d643b74bf07021addcdd5721c573f4509b459d0e",
+  "source_ready_manifest_sha256": "ccc33eca8150ad99f265f774d856f2267a91f6dd93e205d76cbc3074203415d9",
+  "lock_record": {
+    "locked_at": "2026-08-11T12:02:25+08:00",
+    "authorization": "锁定并一次性评估 test",
+    "test_set_accessed_at_lock": false,
+    "selection_changes_after_test_allowed": false
+  }
+}

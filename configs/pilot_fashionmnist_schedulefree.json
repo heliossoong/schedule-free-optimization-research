@@ -1,0 +1,22 @@
+{
+  "dataset": "FashionMNIST",
+  "optimizer": "schedulefree",
+  "learning_rate": 0.0025,
+  "seed": 0,
+  "split_seed": 0,
+  "train_size": 55000,
+  "validation_size": 5000,
+  "epochs": 14,
+  "batch_size": 128,
+  "weight_decay": 0.01,
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "eps": 1e-08,
+  "validation_threshold": 0.9,
+  "warmup_fraction": 0.05,
+  "use_batchnorm": false,
+  "dropout_block": 0.1,
+  "dropout_head": 0.3,
+  "foreach": false,
+  "num_workers": 0
+}

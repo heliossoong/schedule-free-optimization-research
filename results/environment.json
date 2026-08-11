@@ -1,0 +1,25 @@
+{
+  "captured_date": "2026-08-11",
+  "python": "3.13.9",
+  "python_executable": "/Users/phantaci/Documents/Rethinkfun深度学习/schedule_free_research/.venv/bin/python",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "packages": {
+    "torch": "2.10.0",
+    "torchvision": "0.25.0",
+    "schedulefree": "1.4.1",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.6",
+    "pytest": "8.4.2",
+    "typing_extensions": "4.15.0"
+  },
+  "schedulefree_source": {
+    "url": "https://github.com/facebookresearch/schedule_free.git",
+    "commit_id": "70785b53e778d0e872c0bbb75ff4ee54ee10c291",
+    "requested_revision": "70785b53e778d0e872c0bbb75ff4ee54ee10c291",
+    "vcs": "git"
+  },
+  "mps_built": true,
+  "mps_available": true,
+  "mps_fallback_env": null
+}

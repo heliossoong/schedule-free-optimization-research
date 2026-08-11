@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "completed_at": "2026-08-11T12:03:16+08:00",
+  "test_set_accessed": true,
+  "test_results_used_for_selection": false,
+  "selection_changed_after_test": false,
+  "authorization_manifest_sha256": "ac5a9fcd04b0532c1e808ff31d2903858a409fa7dbd6d886d6ed115d727e46c0",
+  "final_test_plan_sha256": "394d80dabfa206f3df8acc3dcc722ce79bcf5d265f8efd833aa81804fad4ae6d",
+  "evaluation_count": 21,
+  "rows": [
+    {
+      "evaluation_id": "e1_adamw_constant_lr0p001_seed0",
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seed": 0,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9211,
+      "test_nll": 0.24733517072200775,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5603548330000194
+    },
+    {
+      "evaluation_id": "e1_adamw_constant_lr0p001_seed1",
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9199,
+      "test_nll": 0.25406814695596697,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.47867541699997673
+    },
+    {
+      "evaluation_id": "e1_adamw_constant_lr0p001_seed2",
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seed": 2,
+      "checkpoint_epoch": 13,
+      "test_accuracy": 0.9136,
+      "test_nll": 0.24961921710968019,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.47408841700053017
+    },
+    {
+      "evaluation_id": "e1_adamw_cosine_lr0p003_seed0",
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seed": 0,
+      "checkpoint_epoch": 13,
+      "test_accuracy": 0.9268,
+      "test_nll": 0.25460092219114305,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.4720573329996114
+    },
+    {
+      "evaluation_id": "e1_adamw_cosine_lr0p003_seed1",
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.925,
+      "test_nll": 0.2529640905201435,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.48700895799993305
+    },
+    {
+      "evaluation_id": "e1_adamw_cosine_lr0p003_seed2",
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seed": 2,
+      "checkpoint_epoch": 12,
+      "test_accuracy": 0.9256,
+      "test_nll": 0.2441230122447014,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.47373837499981164
+    },
+    {
+      "evaluation_id": "e1_schedulefree_lr0p005_seed0",
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seed": 0,
+      "checkpoint_epoch": 13,
+      "test_accuracy": 0.9236,
+      "test_nll": 0.29455313673019407,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.47446087499884015
+    },
+    {
+      "evaluation_id": "e1_schedulefree_lr0p005_seed1",
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seed": 1,
+      "checkpoint_epoch": 8,
+      "test_accuracy": 0.9244,
+      "test_nll": 0.23684667935371398,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.4721195000001899
+    },
+    {
+      "evaluation_id": "e1_schedulefree_lr0p005_seed2",
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seed": 2,
+      "checkpoint_epoch": 8,
+      "test_accuracy": 0.9211,
+      "test_nll": 0.24188648872375487,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.47398654200151213
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed0_direct",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "direct",
+      "learning_rate": 0.005,
+      "seed": 0,
+      "checkpoint_epoch": 11,
+      "test_accuracy": 0.9246,
+      "test_nll": 0.24397953873872757,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5283383750011126
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed0_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.005,
+      "seed": 0,
+      "checkpoint_epoch": 11,
+      "test_accuracy": 0.9237,
+      "test_nll": 0.24880213009119034,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5144440830008534
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed1_direct",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "direct",
+      "learning_rate": 0.005,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9278,
+      "test_nll": 0.2535779838085175,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5129555000003165
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed1_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.005,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9269,
+      "test_nll": 0.2593130602836609,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5143937079992611
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed2_direct",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "direct",
+      "learning_rate": 0.005,
+      "seed": 2,
+      "checkpoint_epoch": 13,
+      "test_accuracy": 0.9278,
+      "test_nll": 0.2470675811767578,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5128353750005772
+    },
+    {
+      "evaluation_id": "e2_schedulefree_bn_lr0p005_seed2_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.005,
+      "seed": 2,
+      "checkpoint_epoch": 13,
+      "test_accuracy": 0.9277,
+      "test_nll": 0.25329176342487336,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.513974291001432
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed0_direct",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "direct",
+      "learning_rate": 0.001,
+      "seed": 0,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.919,
+      "test_nll": 0.23658427048921585,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5175322089999099
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed0_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.001,
+      "seed": 0,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9192,
+      "test_nll": 0.2418570168018341,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5182670840003993
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed1_direct",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "direct",
+      "learning_rate": 0.001,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.921,
+      "test_nll": 0.23832149159908295,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5168074590001197
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed1_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.001,
+      "seed": 1,
+      "checkpoint_epoch": 14,
+      "test_accuracy": 0.9203,
+      "test_nll": 0.24114640806913376,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5152404170003138
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed2_direct",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "direct",
+      "learning_rate": 0.001,
+      "seed": 2,
+      "checkpoint_epoch": 11,
+      "test_accuracy": 0.9131,
+      "test_nll": 0.24055820136070252,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5154666250000446
+    },
+    {
+      "evaluation_id": "e2_adamw_constant_bn_lr0p001_seed2_bn_only_recalibration",
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.001,
+      "seed": 2,
+      "checkpoint_epoch": 11,
+      "test_accuracy": 0.9139,
+      "test_nll": 0.24235380218029023,
+      "test_samples": 10000,
+      "evaluation_seconds": 0.5124748750004073
+    }
+  ],
+  "summaries": [
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9182,
+      "std_test_accuracy": 0.004028647415696777,
+      "mean_test_nll": 0.2503408449292183,
+      "std_test_nll": 0.0034240038367696676
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9258,
+      "std_test_accuracy": 0.0009165151389911277,
+      "mean_test_nll": 0.2505626749853293,
+      "std_test_nll": 0.005636643206694073
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9230333333333334,
+      "std_test_accuracy": 0.0017214335111566934,
+      "mean_test_nll": 0.2577621016025543,
+      "std_test_nll": 0.03196146302884155
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "direct",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9267333333333333,
+      "std_test_accuracy": 0.0018475208614067912,
+      "mean_test_nll": 0.24820836790800097,
+      "std_test_nll": 0.004899855376853368
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9260999999999999,
+      "std_test_accuracy": 0.00211660104885167,
+      "mean_test_nll": 0.25380231793324154,
+      "std_test_nll": 0.005274031930815232
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "direct",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9177000000000001,
+      "std_test_accuracy": 0.00410731055558258,
+      "mean_test_nll": 0.23848798781633376,
+      "std_test_nll": 0.0019921903487387536
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9178000000000001,
+      "std_test_accuracy": 0.0034219877264537145,
+      "mean_test_nll": 0.24178574235041936,
+      "std_test_nll": 0.0006068444368058314
+    }
+  ]
+}

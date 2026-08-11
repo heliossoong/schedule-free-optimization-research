@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schedule-free-research"
+version = "0.1.0"
+description = "Strict-validation reproduction study of Schedule-Free optimization"
+requires-python = ">=3.13,<3.14"
+
+[tool.setuptools]
+packages = ["sf_research"]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["src"]
+

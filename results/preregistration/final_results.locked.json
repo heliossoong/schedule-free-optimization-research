@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "status": "test_consumed_locked",
+  "locked_at": "2026-08-11T12:06:34+08:00",
+  "test_set_accessed": true,
+  "test_results_used_for_selection": false,
+  "selection_changed_after_test": false,
+  "source_authorization_lock": "results/preregistration/final_test.locked.json",
+  "source_authorization_lock_file_sha256": "df6650be5546b5bd31c957db8aa1382bdb1a8b4fb96f627286c06265df1628fa",
+  "source_authorization_lock_sha256": "ac5a9fcd04b0532c1e808ff31d2903858a409fa7dbd6d886d6ed115d727e46c0",
+  "evaluation_count": 21,
+  "samples_per_evaluation": 10000,
+  "artifacts_sha256": {
+    "results/final_test/consumption.json": "578ec242dd04de050c7bf0fbe44f6a5a9d29a7e65088397e7f2ac31268c809bd",
+    "results/final_test/results.json": "e513045d6d6fc71864fb622af295121ac7f14aade2a8a863f8fe95319d64e674",
+    "results/final_test/results.partial.json": "74c420d19dffa26f192ead935f274f0dbe6743bf67776443cabb098e373e1ca2",
+    "results/final_test/test_metrics.csv": "c6a1cdda6bc787e95f1bd9f1e4e800d0f3733caa8e7642ac3338f18d2ef92907",
+    "results/final_test/test_summary.csv": "e0b53d14aabc73d40da8ead883892c3ee34f41fefc0db167c6f92fd0e96b7272",
+    "results/final_test/analysis.json": "649e11170493dd4ebe47c87e8a1a96c300a61e05f43da57446a31c92e1f214c2",
+    "results/final_test/complete_comparison.csv": "0f3815096b47699fd5a0033fb8bfb59217bd1b88921abf20e761a1ecd3832526",
+    "results/final_test/final_test_comparison.png": "f182122cf779f616caf9e11748046c72077607a15a61a3f1448be438fe28f592",
+    "results/final_test/bn_test_deltas.png": "b27db8c5f58b4cc4f065eb42686f984942031fca602fb9b74f9f0e4cebcaaf6c",
+    "FINAL_TEST_RESULTS.md": "0eddb57026c19a11d4045fc008f846886339a009ade2bb2da5bde77ed11c9370",
+    "MILESTONE_05_TEST.md": "c56615c04d9ce8260c56f45ced3bc361b5040c818a3aab59bdfc8b1848a92e08"
+  },
+  "analysis_implementation_sha256": {
+    "scripts/analyze_final_test.py": "f03816f476391534872e346d82d608f719eb609258caccb37ae49c5c9d9d7a0a",
+    "scripts/lock_final_results.py": "be380a8c032c287a57b9cb66c18d2df15db75ef8f99e854457f5fcb505c8f5da"
+  },
+  "summaries": [
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9182,
+      "std_test_accuracy": 0.004028647415696777,
+      "mean_test_nll": 0.2503408449292183,
+      "std_test_nll": 0.0034240038367696676
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9258,
+      "std_test_accuracy": 0.0009165151389911277,
+      "mean_test_nll": 0.2505626749853293,
+      "std_test_nll": 0.005636643206694073
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9230333333333334,
+      "std_test_accuracy": 0.0017214335111566934,
+      "mean_test_nll": 0.2577621016025543,
+      "std_test_nll": 0.03196146302884155
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "direct",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9267333333333333,
+      "std_test_accuracy": 0.0018475208614067912,
+      "mean_test_nll": 0.24820836790800097,
+      "std_test_nll": 0.004899855376853368
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "schedulefree",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9260999999999999,
+      "std_test_accuracy": 0.00211660104885167,
+      "mean_test_nll": 0.25380231793324154,
+      "std_test_nll": 0.005274031930815232
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "direct",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9177000000000001,
+      "std_test_accuracy": 0.00410731055558258,
+      "mean_test_nll": 0.23848798781633376,
+      "std_test_nll": 0.0019921903487387536
+    },
+    {
+      "experiment": "E2",
+      "optimizer": "adamw_constant",
+      "condition": "bn_only_recalibration",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9178000000000001,
+      "std_test_accuracy": 0.0034219877264537145,
+      "mean_test_nll": 0.24178574235041936,
+      "std_test_nll": 0.0006068444368058314
+    }
+  ],
+  "interpretation": {
+    "rq1": "Schedule-Free remains fastest to the validation threshold.",
+    "rq2": "Faster threshold attainment did not imply the best mean test accuracy; cosine ranked highest on test accuracy.",
+    "rq3": "BN-only test deltas remained below the registered validation effect magnitudes for both optimizers."
+  },
+  "manifest_sha256": "8b3965e16afda3089d06383bf3d02708b414313f05fe6728589de6caafc14803"
+}

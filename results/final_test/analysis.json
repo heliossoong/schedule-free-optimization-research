@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "test_set_accessed": true,
+  "test_results_used_for_selection": false,
+  "selection_changed_after_test": false,
+  "e1_test_summaries": [
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_constant",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9182,
+      "std_test_accuracy": 0.004028647415696777,
+      "mean_test_nll": 0.2503408449292183,
+      "std_test_nll": 0.0034240038367696676
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "adamw_cosine",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9258,
+      "std_test_accuracy": 0.0009165151389911277,
+      "mean_test_nll": 0.2505626749853293,
+      "std_test_nll": 0.005636643206694073
+    },
+    {
+      "experiment": "E1",
+      "optimizer": "schedulefree",
+      "condition": "selected_checkpoint",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mean_test_accuracy": 0.9230333333333334,
+      "std_test_accuracy": 0.0017214335111566934,
+      "mean_test_nll": 0.2577621016025543,
+      "std_test_nll": 0.03196146302884155
+    }
+  ],
+  "e2_bn_test_deltas": {
+    "schedulefree": {
+      "accuracy_by_seed": [
+        -0.0009000000000000119,
+        -0.0009000000000000119,
+        -9.999999999998899e-05
+      ],
+      "mean_accuracy_delta": -0.0006333333333333376,
+      "nll_by_seed": [
+        0.004822591352462768,
+        0.00573507647514343,
+        0.006224182248115551
+      ],
+      "mean_nll_delta": 0.005593950025240583,
+      "accuracy_material_at_validation_threshold": false,
+      "nll_material_at_validation_threshold": false
+    },
+    "adamw_constant": {
+      "accuracy_by_seed": [
+        0.00019999999999997797,
+        -0.0007000000000000339,
+        0.0008000000000000229
+      ],
+      "mean_accuracy_delta": 9.999999999998899e-05,
+      "nll_by_seed": [
+        0.0052727463126182594,
+        0.0028249164700508145,
+        0.0017956008195877116
+      ],
+      "mean_nll_delta": 0.003297754534085595,
+      "accuracy_material_at_validation_threshold": false,
+      "nll_material_at_validation_threshold": false
+    }
+  },
+  "interpretation": {
+    "rq1": "Schedule-Free remains fastest to the validation threshold.",
+    "rq2": "Faster threshold attainment did not imply the best mean test accuracy; cosine ranked highest on test accuracy.",
+    "rq3": "BN-only test deltas remained below the registered validation effect magnitudes for both optimizers."
+  }
+}

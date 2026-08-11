@@ -1,0 +1,7 @@
+torch==2.10.0
+torchvision==0.25.0
+numpy==2.3.5
+matplotlib==3.10.6
+typing_extensions==4.15.0
+schedulefree @ git+https://github.com/facebookresearch/schedule_free.git@70785b53e778d0e872c0bbb75ff4ee54ee10c291
+

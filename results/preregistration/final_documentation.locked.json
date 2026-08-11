@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "project_complete_docs_locked",
+  "locked_at": "2026-08-11T16:14:45+08:00",
+  "test_set_accessed": true,
+  "test_results_used_for_selection": false,
+  "selection_changed_after_test": false,
+  "dataset_loaded_during_documentation_audit": false,
+  "source_final_results_lock": "results/preregistration/final_results.locked.json",
+  "source_final_results_file_sha256": "3650a284450fd46b0d2208b3d14141ddf7cdc9edf1b2cfc5d0f10988be138ebd",
+  "source_final_results_manifest_sha256": "8b3965e16afda3089d06383bf3d02708b414313f05fe6728589de6caafc14803",
+  "tests": {
+    "passed": 34,
+    "skipped": 1,
+    "failed": 0
+  },
+  "artifacts_sha256": {
+    "README.md": "4940178c991fe622300fb83cf27ff39d797c5044ce5e4f5d12d424caedbb6e37",
+    "REPORT.md": "670703afb845a6e7346b8ca317eb34ecf40a9474519edcf374167f191373fb08",
+    "ADVISOR_BRIEF.md": "c9839c9b1111f8adff486ebc90101a01492f57b4887fe6d8933e67e2c43a0231",
+    "LIMITATIONS.md": "d0b5f6e829608b1ab3dd8bca07e2a6a758c3097284155fa631654a2c8d520254",
+    "UPSTREAM.md": "c2ddfec005758185917889aed343b31255bac7387e5ebc2e5b96a9347cbfd2d5",
+    "PROJECT_PLAN.md": "854a3a7a3f7a30e8f61d18ff32655973e1dd4b0b7335aa40c18d241e5750be7b",
+    "REPRODUCIBILITY.md": "b3a1e01a55632762171850596ebfe1a8fb3e7873000f799843a1aa444319f73b",
+    "PUBLIC_RELEASE.md": "6df96f8550ed03886aca7febe2481695c7064c5d3b05d7c09756990704d32317",
+    "FINAL_TEST_RESULTS.md": "0eddb57026c19a11d4045fc008f846886339a009ade2bb2da5bde77ed11c9370",
+    "MILESTONE_05_TEST.md": "c56615c04d9ce8260c56f45ced3bc361b5040c818a3aab59bdfc8b1848a92e08",
+    "MILESTONE_06_FINAL.md": "e2ea97ec471e9c89185fd7057d991a6ee87e96628bea6c1ae6d078cf9a55d9e5",
+    "scripts/verify_final_project.py": "a08842742f428611240abecf1c642867405fcba19c882a601f8d0a228402d331",
+    "results/final_test/complete_comparison.csv": "0f3815096b47699fd5a0033fb8bfb59217bd1b88921abf20e761a1ecd3832526",
+    "results/e1/figures/learning_curves.png": "f8ce65926be0fe8a7824b1cf0aead61bd6e6475f029819a3875aa9e2edfb18d0",
+    "results/e1/figures/threshold_wall_clock.png": "25245f01007161a21e1fb585b6d96b409d245caeb3d182e8be78ac46f36be8ff",
+    "results/e2/figures/bn_calibration.png": "63d0c7457b0991b3c2e3586ceb13fbafe88444672d7c2e20cba563ca8973f20f",
+    "results/final_test/final_test_comparison.png": "f182122cf779f616caf9e11748046c72077607a15a61a3f1448be438fe28f592",
+    "results/final_test/bn_test_deltas.png": "b27db8c5f58b4cc4f065eb42686f984942031fca602fb9b74f9f0e4cebcaaf6c",
+    "results/e1/FAILURE_ANALYSIS.md": "23015e3417f8a35ebe8b32cf64f779b0f3bf0e8853eff1324fa555a60131a20d"
+  },
+  "manifest_sha256": "bf878dbc3eddba73e7f4f98cd5f95e6a239bf314f761db520cb05f7cf1d20e97"
+}

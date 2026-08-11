@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "test_set_accessed": false,
+  "source_manifest_sha256": "0e1276cceaa46486b0944e7046df5f94277cd00c0c3f9dddb1bd4042d18860bb",
+  "run_count": 27,
+  "epoch_row_count": 378,
+  "matrix_started_at": "2026-08-11T00:36:20+08:00",
+  "matrix_wall_clock_seconds": 5329.372479707818,
+  "all_metrics_finite": true,
+  "failures": [],
+  "recipe_summaries": [
+    {
+      "optimizer": "adamw_constant",
+      "learning_rate": 0.0003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9194,
+      "std_best_validation_accuracy": 0.002107130750570537,
+      "mean_checkpoint_validation_nll": 0.22180715807477633,
+      "mean_best_epoch": 14,
+      "mean_threshold_epoch": 5.666666666666667,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 80.70486076370192,
+      "std_threshold_seconds": 11.562596060313524,
+      "mean_end_to_end_seconds": 216.855830819346,
+      "std_end_to_end_seconds": 20.208165894885372,
+      "mean_training_throughput": 4479.7627138262305,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.4345419704914093
+    },
+    {
+      "optimizer": "adamw_constant",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9232,
+      "std_best_validation_accuracy": 0.0015620499351813508,
+      "mean_checkpoint_validation_nll": 0.2276046305814137,
+      "mean_best_epoch": 13.666666666666666,
+      "mean_threshold_epoch": 4,
+      "std_threshold_epoch": 1.0,
+      "mean_threshold_seconds": 45.73744054192988,
+      "std_threshold_seconds": 11.470720463371611,
+      "mean_end_to_end_seconds": 192.15645745796306,
+      "std_end_to_end_seconds": 2.5101434274972045,
+      "mean_training_throughput": 4928.826081170645,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 46.91313934326172,
+      "max_positive_loss_jump": 2.0412065982818604
+    },
+    {
+      "optimizer": "adamw_constant",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9089333333333334,
+      "std_best_validation_accuracy": 0.00050332229568472,
+      "mean_checkpoint_validation_nll": 0.25119571070174374,
+      "mean_best_epoch": 12,
+      "mean_threshold_epoch": 7,
+      "std_threshold_epoch": 1.0,
+      "mean_threshold_seconds": 78.49112388763267,
+      "std_threshold_seconds": 12.796457457115295,
+      "mean_end_to_end_seconds": 189.72261101430436,
+      "std_end_to_end_seconds": 1.5227276390517523,
+      "mean_training_throughput": 4992.750776911754,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 68.08214569091797,
+      "max_positive_loss_jump": 11.974548578262329
+    },
+    {
+      "optimizer": "adamw_cosine",
+      "learning_rate": 0.0003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9144666666666666,
+      "std_best_validation_accuracy": 0.0015011106998930293,
+      "mean_checkpoint_validation_nll": 0.23307413763801257,
+      "mean_best_epoch": 12.666666666666666,
+      "mean_threshold_epoch": 5.666666666666667,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 69.27972688929488,
+      "std_threshold_seconds": 10.535535720351774,
+      "mean_end_to_end_seconds": 208.9889057779607,
+      "std_end_to_end_seconds": 15.01881329503585,
+      "mean_training_throughput": 4538.511950650585,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.5278110504150391
+    },
+    {
+      "optimizer": "adamw_cosine",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9278,
+      "std_best_validation_accuracy": 0.0015099668870541527,
+      "mean_checkpoint_validation_nll": 0.20645160332520804,
+      "mean_best_epoch": 13,
+      "mean_threshold_epoch": 3.6666666666666665,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 42.3756319579746,
+      "std_threshold_seconds": 6.807528351975373,
+      "mean_end_to_end_seconds": 194.9974389166649,
+      "std_end_to_end_seconds": 0.04712462419264697,
+      "mean_training_throughput": 4843.226564899879,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.5126018524169922
+    },
+    {
+      "optimizer": "adamw_cosine",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9289999999999999,
+      "std_best_validation_accuracy": 0.0003464101615138014,
+      "mean_checkpoint_validation_nll": 0.2186436174650987,
+      "mean_best_epoch": 13,
+      "mean_threshold_epoch": 3.6666666666666665,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 42.3216708463539,
+      "std_threshold_seconds": 6.446863968858112,
+      "mean_end_to_end_seconds": 194.14105066668708,
+      "std_end_to_end_seconds": 0.517999524320049,
+      "mean_training_throughput": 4868.909499203235,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.4697575569152832
+    },
+    {
+      "optimizer": "schedulefree",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9251333333333334,
+      "std_best_validation_accuracy": 0.003442867022313406,
+      "mean_checkpoint_validation_nll": 0.21181376418471337,
+      "mean_best_epoch": 13.333333333333334,
+      "mean_threshold_epoch": 3.6666666666666665,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 41.854812971238665,
+      "std_threshold_seconds": 6.5577163721003435,
+      "mean_end_to_end_seconds": 193.38417137464663,
+      "std_end_to_end_seconds": 0.10926931956537903,
+      "mean_training_throughput": 4892.411937799533,
+      "mean_optimizer_state_bytes": 3372368,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.5126066207885742
+    },
+    {
+      "optimizer": "schedulefree",
+      "learning_rate": 0.0025,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9282666666666667,
+      "std_best_validation_accuracy": 0.0009451631252505233,
+      "mean_checkpoint_validation_nll": 0.22073477272987366,
+      "mean_best_epoch": 11.333333333333334,
+      "mean_threshold_epoch": 2.6666666666666665,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 30.551807583038073,
+      "std_threshold_seconds": 6.564478853352422,
+      "mean_end_to_end_seconds": 193.13168980569267,
+      "std_end_to_end_seconds": 0.2983122932045113,
+      "mean_training_throughput": 4900.574609652439,
+      "mean_optimizer_state_bytes": 3372368,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.48039722442626953
+    },
+    {
+      "optimizer": "schedulefree",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9293333333333333,
+      "std_best_validation_accuracy": 0.001747378989610798,
+      "mean_checkpoint_validation_nll": 0.22473735592563945,
+      "mean_best_epoch": 9.666666666666666,
+      "mean_threshold_epoch": 2,
+      "std_threshold_epoch": 0.0,
+      "mean_threshold_seconds": 22.92647370758156,
+      "std_threshold_seconds": 0.38479144226156153,
+      "mean_end_to_end_seconds": 193.07933740267376,
+      "std_end_to_end_seconds": 0.4608607410920974,
+      "mean_training_throughput": 4900.041172691925,
+      "mean_optimizer_state_bytes": 3372368,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.42768335342407227
+    }
+  ],
+  "selected_per_optimizer": [
+    {
+      "optimizer": "adamw_constant",
+      "learning_rate": 0.001,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9232,
+      "std_best_validation_accuracy": 0.0015620499351813508,
+      "mean_checkpoint_validation_nll": 0.2276046305814137,
+      "mean_best_epoch": 13.666666666666666,
+      "mean_threshold_epoch": 4,
+      "std_threshold_epoch": 1.0,
+      "mean_threshold_seconds": 45.73744054192988,
+      "std_threshold_seconds": 11.470720463371611,
+      "mean_end_to_end_seconds": 192.15645745796306,
+      "std_end_to_end_seconds": 2.5101434274972045,
+      "mean_training_throughput": 4928.826081170645,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 46.91313934326172,
+      "max_positive_loss_jump": 2.0412065982818604
+    },
+    {
+      "optimizer": "adamw_cosine",
+      "learning_rate": 0.003,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9289999999999999,
+      "std_best_validation_accuracy": 0.0003464101615138014,
+      "mean_checkpoint_validation_nll": 0.2186436174650987,
+      "mean_best_epoch": 13,
+      "mean_threshold_epoch": 3.6666666666666665,
+      "std_threshold_epoch": 0.5773502691896257,
+      "mean_threshold_seconds": 42.3216708463539,
+      "std_threshold_seconds": 6.446863968858112,
+      "mean_end_to_end_seconds": 194.14105066668708,
+      "std_end_to_end_seconds": 0.517999524320049,
+      "mean_training_throughput": 4868.909499203235,
+      "mean_optimizer_state_bytes": 3372392,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.4697575569152832
+    },
+    {
+      "optimizer": "schedulefree",
+      "learning_rate": 0.005,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "run_count": 3,
+      "threshold_reached_count": 3,
+      "mean_best_validation_accuracy": 0.9293333333333333,
+      "std_best_validation_accuracy": 0.001747378989610798,
+      "mean_checkpoint_validation_nll": 0.22473735592563945,
+      "mean_best_epoch": 9.666666666666666,
+      "mean_threshold_epoch": 2,
+      "std_threshold_epoch": 0.0,
+      "mean_threshold_seconds": 22.92647370758156,
+      "std_threshold_seconds": 0.38479144226156153,
+      "mean_end_to_end_seconds": 193.07933740267376,
+      "std_end_to_end_seconds": 0.4608607410920974,
+      "mean_training_throughput": 4900.041172691925,
+      "mean_optimizer_state_bytes": 3372368,
+      "max_gradient_l2": 33.71758270263672,
+      "max_positive_loss_jump": 0.42768335342407227
+    }
+  ],
+  "selection_audits": {
+    "adamw_constant": {
+      "maximum_mean_best_validation_accuracy": 0.9232,
+      "close_accuracy_absolute": 0.001,
+      "close_candidates": [
+        {
+          "optimizer": "adamw_constant",
+          "learning_rate": 0.001,
+          "mean_best_validation_accuracy": 0.9232,
+          "mean_checkpoint_validation_nll": 0.2276046305814137
+        }
+      ],
+      "tie_breakers": [
+        "lowest mean checkpoint validation NLL",
+        "lowest sample SD of best validation accuracy",
+        "highest threshold reach count",
+        "lowest mean threshold epoch",
+        "lowest mean threshold train+validation seconds",
+        "lower learning rate only as deterministic final fallback"
+      ]
+    },
+    "adamw_cosine": {
+      "maximum_mean_best_validation_accuracy": 0.9289999999999999,
+      "close_accuracy_absolute": 0.001,
+      "close_candidates": [
+        {
+          "optimizer": "adamw_cosine",
+          "learning_rate": 0.003,
+          "mean_best_validation_accuracy": 0.9289999999999999,
+          "mean_checkpoint_validation_nll": 0.2186436174650987
+        }
+      ],
+      "tie_breakers": [
+        "lowest mean checkpoint validation NLL",
+        "lowest sample SD of best validation accuracy",
+        "highest threshold reach count",
+        "lowest mean threshold epoch",
+        "lowest mean threshold train+validation seconds",
+        "lower learning rate only as deterministic final fallback"
+      ]
+    },
+    "schedulefree": {
+      "maximum_mean_best_validation_accuracy": 0.9293333333333333,
+      "close_accuracy_absolute": 0.001,
+      "close_candidates": [
+        {
+          "optimizer": "schedulefree",
+          "learning_rate": 0.005,
+          "mean_best_validation_accuracy": 0.9293333333333333,
+          "mean_checkpoint_validation_nll": 0.22473735592563945
+        }
+      ],
+      "tie_breakers": [
+        "lowest mean checkpoint validation NLL",
+        "lowest sample SD of best validation accuracy",
+        "highest threshold reach count",
+        "lowest mean threshold epoch",
+        "lowest mean threshold train+validation seconds",
+        "lower learning rate only as deterministic final fallback"
+      ]
+    }
+  },
+  "validation_preferred_recipe": {
+    "optimizer": "adamw_cosine",
+    "learning_rate": 0.003,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "run_count": 3,
+    "threshold_reached_count": 3,
+    "mean_best_validation_accuracy": 0.9289999999999999,
+    "std_best_validation_accuracy": 0.0003464101615138014,
+    "mean_checkpoint_validation_nll": 0.2186436174650987,
+    "mean_best_epoch": 13,
+    "mean_threshold_epoch": 3.6666666666666665,
+    "std_threshold_epoch": 0.5773502691896257,
+    "mean_threshold_seconds": 42.3216708463539,
+    "std_threshold_seconds": 6.446863968858112,
+    "mean_end_to_end_seconds": 194.14105066668708,
+    "std_end_to_end_seconds": 0.517999524320049,
+    "mean_training_throughput": 4868.909499203235,
+    "mean_optimizer_state_bytes": 3372392,
+    "max_gradient_l2": 33.71758270263672,
+    "max_positive_loss_jump": 0.4697575569152832
+  },
+  "validation_preferred_audit": {
+    "maximum_mean_best_validation_accuracy": 0.9293333333333333,
+    "close_accuracy_absolute": 0.001,
+    "close_candidates": [
+      {
+        "optimizer": "adamw_cosine",
+        "learning_rate": 0.003,
+        "mean_best_validation_accuracy": 0.9289999999999999,
+        "mean_checkpoint_validation_nll": 0.2186436174650987
+      },
+      {
+        "optimizer": "schedulefree",
+        "learning_rate": 0.005,
+        "mean_best_validation_accuracy": 0.9293333333333333,
+        "mean_checkpoint_validation_nll": 0.22473735592563945
+      }
+    ],
+    "tie_breakers": [
+      "lowest mean checkpoint validation NLL",
+      "lowest sample SD of best validation accuracy",
+      "highest threshold reach count",
+      "lowest mean threshold epoch",
+      "lowest mean threshold train+validation seconds",
+      "lower learning rate only as deterministic final fallback"
+    ]
+  },
+  "instability_case": {
+    "selection_rule": "largest recorded positive batch-loss jump; no non-finite runs",
+    "run_id": "adamw_constant_lr0p003_seed2",
+    "optimizer": "adamw_constant",
+    "learning_rate": 0.003,
+    "seed": 2,
+    "max_positive_loss_jump": 11.974548578262329,
+    "max_gradient_l2": 54.18244934082031,
+    "best_validation_accuracy": 0.9094,
+    "checkpoint_validation_nll": 0.25011769764125347
+  },
+  "interpretation_boundary": {
+    "rq1": "validation-only optimization speed; test not accessed",
+    "rq2": "best validation accuracy/NLL and full-budget cost only; final generalization pending",
+    "rq3": "not addressed by E1; requires E2 BatchNorm ablation"
+  }
+}

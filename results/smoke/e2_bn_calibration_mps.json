@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "device": "mps",
+  "test_set_accessed": false,
+  "input_shape": [
+    32,
+    1,
+    28,
+    28
+  ],
+  "output_shape": [
+    32,
+    10
+  ],
+  "training": {
+    "loss": 18.143542110919952,
+    "accuracy": 0.09375,
+    "correct": 12,
+    "samples": 128,
+    "seconds": 4.707881040999382,
+    "samples_per_second": 27.18845248749708,
+    "max_gradient_l2": 68.38326263427734,
+    "mean_gradient_l2": 43.13751554489136,
+    "parameter_l2": 23.884382247924805,
+    "max_positive_loss_jump": 25.369797468185425,
+    "optimizer_tensor_numel": 843476,
+    "optimizer_tensor_bytes": 3373904,
+    "optimizer_scalar_count": 0
+  },
+  "direct_validation": {
+    "loss": 14.826648712158203,
+    "accuracy": 0.0625,
+    "correct": 2,
+    "samples": 32,
+    "seconds": 0.14013687500028027,
+    "samples_per_second": 228.34817745105278,
+    "max_gradient_l2": null,
+    "mean_gradient_l2": null,
+    "parameter_l2": 23.881547927856445,
+    "max_positive_loss_jump": null,
+    "optimizer_tensor_numel": null,
+    "optimizer_tensor_bytes": null,
+    "optimizer_scalar_count": null
+  },
+  "conditions": {
+    "naive_recalibration": {
+      "calibration": {
+        "mode": "naive_recalibration",
+        "batches": 4,
+        "samples": 128,
+        "parameter_hash_before": "30b5599fee3d0b8980ab85c5051763349a73df60a37ceea713c30d17983ea864",
+        "parameter_hash_after": "30b5599fee3d0b8980ab85c5051763349a73df60a37ceea713c30d17983ea864",
+        "bn_buffer_hash_before": "68430c21faeca675c2b29fa3d92d6f27e9c522ff42b1f9c0ce4ffb774827410f",
+        "bn_buffer_hash": "ca7d5a8ea823d8df300b9c65f8815ab4bfe3b884e5e250ba30efcccb0bfa28ac",
+        "non_bn_buffer_hash_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "non_bn_buffer_hash_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dropout_training_during_calibration": true,
+        "seconds": 0.5358337079997
+      },
+      "validation": {
+        "loss": 8.877011775970459,
+        "accuracy": 0.0625,
+        "correct": 2,
+        "samples": 32,
+        "seconds": 0.0086961249999149,
+        "samples_per_second": 3679.7999109158563,
+        "max_gradient_l2": null,
+        "mean_gradient_l2": null,
+        "parameter_l2": 23.881547927856445,
+        "max_positive_loss_jump": null,
+        "optimizer_tensor_numel": null,
+        "optimizer_tensor_bytes": null,
+        "optimizer_scalar_count": null
+      }
+    },
+    "bn_only_recalibration": {
+      "calibration": {
+        "mode": "bn_only_recalibration",
+        "batches": 4,
+        "samples": 128,
+        "parameter_hash_before": "30b5599fee3d0b8980ab85c5051763349a73df60a37ceea713c30d17983ea864",
+        "parameter_hash_after": "30b5599fee3d0b8980ab85c5051763349a73df60a37ceea713c30d17983ea864",
+        "bn_buffer_hash_before": "68430c21faeca675c2b29fa3d92d6f27e9c522ff42b1f9c0ce4ffb774827410f",
+        "bn_buffer_hash": "afa2ffc13b6c46395934743d52267b58bbc27deab82ee0ad8647482c8604babf",
+        "non_bn_buffer_hash_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "non_bn_buffer_hash_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dropout_training_during_calibration": false,
+        "seconds": 0.009000458000627987
+      },
+      "validation": {
+        "loss": 10.020035743713379,
+        "accuracy": 0.0625,
+        "correct": 2,
+        "samples": 32,
+        "seconds": 0.004529707999608945,
+        "samples_per_second": 7064.473030659503,
+        "max_gradient_l2": null,
+        "mean_gradient_l2": null,
+        "parameter_l2": 23.881547927856445,
+        "max_positive_loss_jump": null,
+        "optimizer_tensor_numel": null,
+        "optimizer_tensor_bytes": null,
+        "optimizer_scalar_count": null
+      }
+    }
+  }
+}
